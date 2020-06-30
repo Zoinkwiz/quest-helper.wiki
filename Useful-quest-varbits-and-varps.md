@@ -1,0 +1,22 @@
+# Dragon Slayer
+
+```
+VarPlayer 177:
+0                        0000000000000000 (Start)
+->63488                  1111100000000000 (Spoken to Oziach)
+->47104                  1011100000000000 (Asked about ship)
+->14336                  0011100000000000 (Asked about shield)
+->12288                  0011000000000000 (Asked about Melzar)
+->8192                   0010000000000000 (Asked about Thalzar)
+->0                      0000000000000000 (Asked about Lozar)
+->4                      0000000000000100 (Talked to Oracle?)
+->131076               100000000000000100 (silk on door)
+->393220              1100000000000000100 (bowl on door)
+->917508             11100000000000000100 (lobster pot on door)
+->1966084           111100000000000000100 (wizard on door)
+->1967876           111100000011100000100 (???)
+->4065028          1111100000011100000100 (Asked Ned)
+->8259332         11111100000011100000100 (Told Ned you've repaired ship)
+->8257540         11111100000000000000100 (???)
+->8257604         11111100000000001000100 (Unlocked shortcut)
+```
