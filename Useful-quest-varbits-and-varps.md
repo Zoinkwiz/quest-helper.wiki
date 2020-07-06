@@ -23,6 +23,8 @@ VarPlayer 177:
 
 # Kingdom of Miscellania
 
+```
 Varbit 75 0->1 Upon offered ring to Brand/Astrid
 Varbit 76: 0->1 upon telling Vargas their daughter/son has agreed to marry you.
 Varbit 80 0->1 Upon talking to Queen Sigrid
+```
