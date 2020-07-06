@@ -20,3 +20,9 @@ VarPlayer 177:
 ->8257540         11111100000000000000100 (???)
 ->8257604         11111100000000001000100 (Unlocked shortcut)
 ```
+
+# Kingdom of Miscellania
+
+Varbit 75 0->1 Upon offered ring to Brand/Astrid
+Varbit 76: 0->1 upon telling Vargas their daughter/son has agreed to marry you.
+Varbit 80 0->1 Upon talking to Queen Sigrid
