@@ -28,3 +28,14 @@ Varbit 75 0->1 Upon offered ring to Brand/Astrid
 Varbit 76: 0->1 upon telling Vargas their daughter/son has agreed to marry you.
 Varbit 80 0->1 Upon talking to Queen Sigrid
 ```
+
+# Royal Trouble
+
+Upon finishing:
+```
+Varbit 2141: 120 ->130
+Varbit 2140: 20->30
+Varbits 2143, 2144, 2149, 2150, 2151, 2152, 2153: 1 -> 0
+Varbit 2158: 6 -> 0 
+Varbit 2156: 5 -> 0
+```
