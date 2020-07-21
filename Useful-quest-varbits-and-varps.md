@@ -39,3 +39,12 @@ Varbits 2143, 2144, 2149, 2150, 2151, 2152, 2153: 1 -> 0
 Varbit 2158: 6 -> 0 
 Varbit 2156: 5 -> 0
 ```
+
+# Hand in the Sand
+
+
+```
+Varbit 1528, 1529, 1530 go to 1 at start of quest. Go back to 0 when for each question you ask Sandy in the interrogation.
+Varbit 1535 0->2 when you finish
+Varbit 1536 0->1 when you finish
+```
