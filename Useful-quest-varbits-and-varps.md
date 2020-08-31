@@ -195,3 +195,40 @@ R:
 ```
 1574 0->4
 ```
+
+
+# King's Ransom
+
+## In trial
+
+```
+Implicate guilt by asking Handyman about the dagger:
+3911, 0->1
+3917, 0->1
+
+Implicate innocence by asking the Dog Handler about Poison:
+3912 0->1
+3918 0->1
+
+Implicate innocence by asking the Butler about the dagger:
+3913 0->1
+3919 0->1
+
+Implicate guilt by asking the cook about the night:
+3914 0->1
+3920 0->1
+
+Implicate innocence by asking the maid about the night:
+3915 0->1
+3921 0->1
+
+3898, represents the number good guesses (excluding thread)
+3899, represents the number bad guesses
+```
+
+## Other
+
+```
+3889 0->1 when broken manor window 
+3893 0->1 once Cromperty gives/notices the scroll
+```
