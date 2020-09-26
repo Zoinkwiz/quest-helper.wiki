@@ -21,6 +21,14 @@ VarPlayer 177:
 ->8257604         11111100000000001000100 (Unlocked shortcut)
 ```
 
+For some reason on second playthrough, the above still worked, however did not appear in the Var Inspector. Instead, I saw Varbits changing. For example:
+
+Talked to Oziach first time, 3742-6 0->1
+Used silk on door, 3747 0->1
+Used Wizard Mindbomb on door, 3750 0->1
+Used lobster pot on door, 3749 0->1
+Used unfired bowl on door, 3748 0->1
+
 # Kingdom of Miscellania
 
 ```
