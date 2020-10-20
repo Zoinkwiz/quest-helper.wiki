@@ -242,3 +242,19 @@ Implicate innocence by asking the maid about the night:
 3889 0->1 when broken manor window 
 3893 0->1 once Cromperty gives/notices the scroll
 ```
+
+# Underground pass
+
+```
+9139, 9140, 9141, 9142, 9143 = 1, Started quest
+9141 = 0, Talked to koftik
+9114, 9138 = 1, Talked to koftik for oil
+9140 = 0, Cross bridge
+9141 = 0, 9140 = 1, Gone down well
+9126 = 1, Entered picklock door
+9141 = 1, 9142 = 0, Pushed boulder
+9127 = 1, got food from knights
+9135 = 1, Koftik told you to go kill dwarves
+9137 = 1 got food from Kamen
+9124 = 1 middle cutscene happened
+```
