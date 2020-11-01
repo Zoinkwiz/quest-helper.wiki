@@ -48,11 +48,11 @@ What this is doing is creating the object with a base step, which is `getCat`. B
 
 This function is used to return all the quest's steps to be used for running the quest helper. It should return a Map of ints (representing the quest's varbit's current value) and the step to use for it.
 
-### getCombatRequirements, getItemRequirements, getItemRecommended
+#### getCombatRequirements, getItemRequirements, getItemRecommended
 
 These are used to provide the relevant details for the sidebar's requirements sections.
 
-### getPanels
+#### getPanels
 
 This is used to provide the actual sections of the quest and steps for each section for the sidebar panel.
 
