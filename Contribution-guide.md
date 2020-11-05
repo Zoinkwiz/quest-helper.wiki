@@ -59,3 +59,13 @@ This is used to provide the actual sections of the quest and steps for each sect
 ## Making a Pull Request
 
 Once you've made your quest, commit your changes to a branch on your fork, then make a Pull Request to allow for a review of it. Once it's been reviewed, it will be merged in.
+
+## Tips for developing
+
+It can be challenging to ensure you're catching all the various changes that occur during a quest, and are properly understanding exactly what changes represent what. There are various things to consider as you develop:
+
+* Enable the dev tools as described in https://github.com/runelite/runelite/wiki/Using-the-client-developer-tools. These will be your bread and butter for checking out IDs, locations, and variable changes
+* Always have the Var Inspector open. This will catch most changes to varplayers and varbits.
+* Try to predict what will happen, and code ahead of doing actions. If you know you need to go talk to Hans next, and it'll likely progress the quest state, code that and then try doing it.
+* For co-ordinates, if you're in an instance, you'll need to use the 'true' position of the instance to define it. The way I currently do this easily is by shift-right clicking the tile of interest, marking it, then checking in the terminal the true co-ordinates.
+* You should use the north east corner of an object's centre to define its position. You should also use the dev tool's object inspector to view the IDs of objects vs just the examine functionality, as often objects which will change in shape/form will have a NullObjectId which persistents through all its variations.
