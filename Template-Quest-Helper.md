@@ -30,6 +30,11 @@ package com.questhelper.quests.YOUR_QUEST_FOLDER;
 )
 public class YOURQUESTFILENAME extends BasicQuestHelper
 {
+        ItemRequirement sampleRequirement;
+        Zone sampleZone;
+        ConditionForStep sampleCondition;
+        QuestStep sampleStep;
+        
 	@Override
 	public Map<Integer, QuestStep> loadSteps()
 	{
@@ -45,28 +50,28 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 
 	public void setupItemRequirements()
 	{
-
+          sampleRequirement = new ItemRequirement("Bucket", ItemID.BUCKET);
 	}
 
 	public void setupZones()
 	{
-
+          sampleZone = new Zone(new WorldPoint(10, 10, 0), new WorldPoint(20, 20, 0));
 	}
 
 	public void setupConditions()
 	{
-
+          sampleCondition = new ZoneCondition(sampleZone);
 	}
 
 	public void setupSteps()
 	{
-		
+          sampleStep = new DetailedQuestStep(this, "Talk to Hans in Lumbridge", sampleRequirement);
 	}
 
 	@Override
 	public ArrayList<ItemRequirement> getItemRequirements()
 	{
-		return new ArrayList<>(Arrays.asList());
+		return new ArrayList<>(Arrays.asList(sampleRequirement));
 	}
 
 	@Override
@@ -78,20 +83,20 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 	@Override
 	public ArrayList<String> getNotes()
 	{
-		return new ArrayList<>(Arrays.asList(""));
+		return new ArrayList<>(Arrays.asList("This is a note to appear in the sidebar"));
 	}
 
 	@Override
 	public ArrayList<String> getCombatRequirements()
 	{
-		return new ArrayList<>(Collections.singletonList(""));
+		return new ArrayList<>(Collections.singletonList("Big scary monster (level 200)"));
 	}
 
 	@Override
 	public ArrayList<PanelDetails> getPanels()
 	{
 		ArrayList<PanelDetails> allSteps = new ArrayList<>();
-		
+		allSteps.add(new PanelDetails("The section's header!", new ArrayList<>(Arrays.asList(sampleStep)), sampleRequirement));
 		return allSteps;
 	}
 }
