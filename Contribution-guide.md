@@ -16,6 +16,8 @@ To run this, try running the QuestHelperPluginTest file.
 
 The `quests` folder contains all the actual helpers themselves. If you were looking to create your own quest helper, you'd create a new folder here for it, then add the files within that. If this is your first quest helper, it'd be recommended to copy the structure of an existing quest helper and go from there.
 
+You can see a template for Quest Helpers in https://github.com/Zoinkwiz/quest-helper/wiki/Template-Quest-Helper.
+
 At the top of a quest helper, you should have the identifier for the quest. For example, for Ernest the Chicken, you would have:
 
 ```
