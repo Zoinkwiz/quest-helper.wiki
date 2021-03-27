@@ -1,3 +1,7 @@
+# General
+
+6347 = Number of quests done
+
 # Dragon Slayer
 
 ```
