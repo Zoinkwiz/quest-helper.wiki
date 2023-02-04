@@ -5,17 +5,14 @@
 This project recommends [IntelliJ IDEA](https://www.jetbrains.com/idea/download) for development; however you can
 use whatever IDE you feel comfortable with.
 
-1. Make sure you have [Lombok](https://github.com/runelite/runelite/wiki/Building-with-IntelliJ-IDEA#installing-lombok) installed.
-   * For IntelliJ users, you can go to `File > Settings > Plugins` to see if you have Lombok installed. If not, you can install it from the Marketplace for free.
+1. [Fork this repository](https://github.com/login?return_to=%2FZoinkwiz%2Fquest-helper).
 
-2. [Fork this repository](https://github.com/login?return_to=%2FZoinkwiz%2Fquest-helper).
-
-3. Clone the repository to your local machine.
+1. Clone the repository to your local machine.
    * For IntelliJ, click [here](https://blog.jetbrains.com/idea/2020/10/clone-a-project-from-github/) to learn how to do that.
 
-3. This project uses Runelite's code conventions. Click [here](https://github.com/runelite/runelite/wiki/Code-Conventions) to see how to install the required code style.
+1. This project uses Runelite's code conventions. Click [here](https://github.com/runelite/runelite/wiki/Code-Conventions) to see how to install the required code style.
 
-4. To run the project (and Runelite by extension), run the ```QuestHelperPluginTest``` file.
+1. To run the project (and Runelite by extension), run the ```QuestHelperPluginTest``` file.
 
 If you are using IntelliJ, you can find the provided run configuration in the ```.\run``` folder.
 * If you are using Intellij 2019.3 or older, the run configuration can be found in ```.idea\runConfigurations```.
