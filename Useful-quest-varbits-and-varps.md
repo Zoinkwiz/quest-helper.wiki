@@ -284,3 +284,33 @@ Told to search crate, 13903 5->10
 13911 = blades
 13912 = tips
 ```
+
+
+## Guardians of the Rift
+
+Read the note in the Tarnished locket:
+
+```
+Would you like to read it?
+- Read it.
+- Leave it alone.
+
+13811 0->1 = Read note
+```
+
+Use it on Lumbridge Guide:
+
+```
+Asked to listen:
+
+- It's okay, I have time to listen.
+- Never mind then. I have to go.
+
+13810 0->1 = 'I'd be happy to give you this amulet in return for that locket.'
+
+'Of course you can have the locket.'
+
+Swapped over amulets:
+13809 0->1
+```
+
