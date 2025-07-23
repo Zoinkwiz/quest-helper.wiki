@@ -38,6 +38,8 @@ and remove `--developer-mode`.
 `--developer-mode` is what enables the dev-tools in Runelite and Quest Helper.
 Running it like this will let you see if there is a difference between dev and release versions of the quest helper.
 
+**If you are using a Jagex Account**, see the [RuneLite wiki's instructions](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts) for how to get that working.
+
 ## Adding a new quest helper
 
 The `quests` folder contains all the actual helpers themselves. If you were looking to create your own quest helper, you'd create a new folder here for it, then add the files within that. If this is your first quest helper, it'd be recommended to copy the structure of an existing quest helper and go from there.
