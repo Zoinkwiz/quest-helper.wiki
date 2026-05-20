@@ -66,8 +66,8 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 
 	void setupSteps()
 	{
-          talkToNpc = new NpcStep(this, "Talk to Hans in Lumbridge", NpcID.HANS, sampleRequirement);
-          climbUpLadder = new ObjectStep(this, "Climb up the ladder", ObjectID.LADDER);
+          talkToNpc = new NpcStep(this, NpcID.HANS, "Talk to Hans in Lumbridge", sampleRequirement);
+          climbUpLadder = new ObjectStep(this, ObjectID.LADDER, "Climb up the ladder");
 	}
 
 	@Override
