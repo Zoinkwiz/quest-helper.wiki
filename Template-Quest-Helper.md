@@ -173,7 +173,7 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 			climbUpLadder
 		), List.of(
             sampleRequirement
-        ));
+        )));
 
 		return sections;
 	}
