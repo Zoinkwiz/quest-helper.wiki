@@ -1,6 +1,6 @@
 ```
 /*
- * Copyright (c) 2020, INSERT_YOUR_NAME_HERE
+ * Copyright (c) 2026, INSERT_YOUR_NAME_HERE
  * All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without
@@ -23,81 +23,159 @@
  * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
  * SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
-package com.questhelper.quests.YOUR_QUEST_FOLDER;
+package com.questhelper.helpers.quests.YOUR_QUEST_FOLDER;
 
-@QuestDescriptor(
-	quest = QuestHelperQuest.YOUR_QUEST
-)
 public class YOURQUESTFILENAME extends BasicQuestHelper
 {
-        ItemRequirement sampleRequirement;
-        Zone sampleZone;
-        ConditionForStep sampleCondition;
-        QuestStep sampleStep;
-        
+    // Required items
+    ItemRequirement sampleRequirement;
+
+    // Recommended items
+    ItemRequirement energyRestorePotion;
+
+    // Mid-quest item requirements
+    ItemRequirement itemAcquiredDuringQuest;
+
+    // Zones
+    Zone sampleZone;
+
+    // Miscellaneous requirements
+    VarbitRequirement hasFinishedCertainTask;
+
+    // Steps
+    NpcStep talkToNpc;
+    ObjectStep climbUpLadder;
+
+    @Override
+	protected void setupZones()
+	{
+        sampleZone = new Zone(new WorldPoint(10, 10, 0), new WorldPoint(20, 20, 0));
+	}
+
+    @Override
+    protected void setupRequirements()
+    {
+        sampleRequirement = new ItemRequirement("Bucket", ItemID.BUCKET);
+
+		energyRestorePotion = new ItemRequirement("Stamina potion", ItemCollections.STAMINA_POTIONS);
+
+        itemAcquiredDuringQuest = new ItemRequirement("Book of Lore", ItemID.BOOK_OF_LORE);
+
+        hasFinishedCertainTask = new VarbitRequirement(VarbitID.TASK_CHECK, 2);
+    }
+
+	void setupSteps()
+	{
+          talkToNpc = new NpcStep(this, "Talk to Hans in Lumbridge", NpcID.HANS, sampleRequirement);
+          climbUpLadder = new ObjectStep(this, "Climb up the ladder", ObjectID.LADDER);
+	}
+
 	@Override
 	public Map<Integer, QuestStep> loadSteps()
 	{
-		setupItemRequirements();
+		initializeRequirements();
 		setupZones();
-		setupConditions();
-                setupSteps();
+        setupSteps();
 		
-		Map<Integer, QuestStep> steps = new HashMap<>();
+		var steps = new HashMap<Integer, QuestStep>();
+
+        steps.put(0, talkToNpc);
+        steps.put(2, climbUpLadder);
 
 		return steps;
 	}
 
-	public void setupItemRequirements()
+	@Override
+	public List<Requirement> getGeneralRequirements()
 	{
-          sampleRequirement = new ItemRequirement("Bucket", ItemID.BUCKET);
-	}
-
-	public void setupZones()
-	{
-          sampleZone = new Zone(new WorldPoint(10, 10, 0), new WorldPoint(20, 20, 0));
-	}
-
-	public void setupConditions()
-	{
-          sampleCondition = new ZoneCondition(sampleZone);
-	}
-
-	public void setupSteps()
-	{
-          sampleStep = new DetailedQuestStep(this, "Talk to Hans in Lumbridge", sampleRequirement);
+		return List.of(
+			new QuestRequirement(QuestHelperQuest.PANDEMONIUM, QuestState.FINISHED),
+			new SkillRequirement(Skill.SAILING, 45, false)
+		);
 	}
 
 	@Override
-	public ArrayList<ItemRequirement> getItemRequirements()
+	public List<Requirement> getGeneralRecommended()
 	{
-		return new ArrayList<>(Arrays.asList(sampleRequirement));
+		return List.of(
+                //
+        );
 	}
 
 	@Override
-	public ArrayList<ItemRequirement> getItemRecommended()
+	public List<ItemRequirement> getItemRequirements()
 	{
-		return new ArrayList<>(Arrays.asList());
+		return List.of(
+			sampleRequirement
+		);
 	}
 
 	@Override
-	public ArrayList<String> getNotes()
+	public List<ItemRequirement> getItemRecommended()
 	{
-		return new ArrayList<>(Arrays.asList("This is a note to appear in the sidebar"));
+		return List.of(
+                energyRestoreOption
+        );
 	}
 
 	@Override
-	public ArrayList<String> getCombatRequirements()
+	public List<String> getCombatRequirements()
 	{
-		return new ArrayList<>(Collections.singletonList("Big scary monster (level 200)"));
+		return List.of(
+			"Big scary monster (lvl 200)"
+		);
+	}
+
+    @Override
+    public List<String> getNotes()
+    {
+        return List.of(
+            "This is a note to appear in the sidebar"
+        );
+    }
+
+	@Override
+	public QuestPointReward getQuestPointReward()
+	{
+		return new QuestPointReward(1);
 	}
 
 	@Override
-	public ArrayList<PanelDetails> getPanels()
+	public List<ExperienceReward> getExperienceRewards()
 	{
-		ArrayList<PanelDetails> allSteps = new ArrayList<>();
-		allSteps.add(new PanelDetails("The section's header!", new ArrayList<>(Arrays.asList(sampleStep)), sampleRequirement));
-		return allSteps;
+		return List.of(
+			new ExperienceReward(Skill.SAILING, 10000),
+			new ExperienceReward(Skill.SLAYER, 8000)
+		);
+	}
+
+	@Override
+	public List<ItemReward> getItemRewards()
+	{
+		return List.of();
+	}
+
+	@Override
+	public List<UnlockReward> getUnlockRewards()
+	{
+		return List.of(
+			new UnlockReward("Access to something grand")
+		);
+	}
+
+	@Override
+	public List<PanelDetails> getPanels()
+	{
+		var sections = new ArrayList<PanelDetails>();
+
+		sections.add(new PanelDetails("The section's header!", List.of(
+			talkToNpc,
+			climbUpLadder
+		), List.of(
+            sampleRequirement
+        ));
+
+		return sections;
 	}
 }
 ```
