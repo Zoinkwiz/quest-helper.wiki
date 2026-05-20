@@ -55,7 +55,7 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
     @Override
     protected void setupRequirements()
     {
-        sampleRequirement = new ItemRequirement("Bucket", ItemID.BUCKET);
+        sampleRequirement = new ItemRequirement("Bucket", ItemID.BUCKET_EMPTY);
 
 		energyRestorePotion = new ItemRequirement("Stamina potion", ItemCollections.STAMINA_POTIONS);
 
