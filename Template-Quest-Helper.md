@@ -74,7 +74,6 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 	public Map<Integer, QuestStep> loadSteps()
 	{
 		initializeRequirements();
-		setupZones();
         setupSteps();
 		
 		var steps = new HashMap<Integer, QuestStep>();
