@@ -59,7 +59,7 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 
 		energyRestorePotion = new ItemRequirement("Stamina potion", ItemCollections.STAMINA_POTIONS);
 
-        itemAcquiredDuringQuest = new ItemRequirement("Book of Lore", ItemID.BOOK_OF_LORE);
+        itemAcquiredDuringQuest = new ItemRequirement("Book of Lore", ItemID.BOOK_OF_ASTROLOGY);
 
         hasFinishedCertainTask = new VarbitRequirement(VarbitID.TASK_CHECK, 2);
     }
