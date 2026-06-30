@@ -244,8 +244,7 @@ It can be challenging to ensure you're catching all the various changes that occ
 
 ## Useful websites/links
 
-`https://www.osrsbox.com/tools/item-search/` - This website is a god-send for searching for item ids.  
+`https://chisel.weirdgloop.org/moid/item_name.html ` - This website is a god-send for searching for item ids.  
 `https://chisel.weirdgloop.org/varbs/index`  - This website is used to find the varbit changes for a quest.  
-`https://github.com/users/Zoinkwiz/projects/1` - This is used to track which quests are currently being worked on and by whom.
 
 If you have any questions that are not covered here, you can ask in our discord channel `#development`.
