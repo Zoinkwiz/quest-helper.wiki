@@ -61,7 +61,7 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 
         itemAcquiredDuringQuest = new ItemRequirement("Book of Lore", ItemID.BOOK_OF_ASTROLOGY);
 
-        hasFinishedCertainTask = new VarbitRequirement(VarbitID.TASK_CHECK, 2);
+        hasFinishedCertainTask = new VarbitRequirement(VarbitID.PORT_TASK_SLOT_2_ID, 2);
     }
 
 	void setupSteps()
