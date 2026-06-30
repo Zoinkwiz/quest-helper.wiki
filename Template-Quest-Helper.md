@@ -113,7 +113,7 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 	public List<ItemRequirement> getItemRecommended()
 	{
 		return List.of(
-                energyRestoreOption
+                energyRestorePotion
         );
 	}
 
