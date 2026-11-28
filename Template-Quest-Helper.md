@@ -207,3 +207,7 @@ public class YOURQUESTFILENAME extends BasicQuestHelper
 	}
 }
 ```
+
+After creating the file, you must:
+ - Define the varbit in QuestVarbits.java
+ - Define the quest in QuestHelperQuest.java
